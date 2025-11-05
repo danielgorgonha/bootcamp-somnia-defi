@@ -22,11 +22,12 @@ Explorer: https://shannon-explorer.somnia.network/
 
 ### 2. Obter STT
 
-**Faucet Oficial**:
+**Faucet Oficial** (pode dar erro "Bot Detected"):
 - [testnet.somnia.network](https://testnet.somnia.network) → "Get Test Tokens"
 
-**Faucet Alternativa**:
-- [thirdweb.com](https://thirdweb.com) → Somnia Faucet
+**Se der erro "Bot Detected"**:
+- [quest.somnia.network](https://quest.somnia.network) → Conecte conta social
+- [thirdweb.com](https://thirdweb.com) → Faucet alternativa
 
 ### 3. Testar Transação
 

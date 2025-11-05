@@ -46,15 +46,26 @@ Block Explorer: https://shannon-explorer.somnia.network/
 
 ### 2.2 Pegar tokens de teste (STT)
 
-**Opção 1 - Faucet Oficial**:
+**Opção 1 - Faucet Oficial** (pode dar erro "Bot Detected"):
 - Acesse: [testnet.somnia.network](https://testnet.somnia.network)
 - Clique em "Get Test Tokens"
-- Insira seu endereço e solicite STT
+- Se der erro "Bot Detected", use as opções abaixo
 
-**Opção 2 - Thirdweb Faucet**:
+**Opção 2 - Conectar conta social**:
+- Acesse: [Somnia Quest Platform](https://quest.somnia.network)
+- Conecte sua carteira MetaMask
+- Faça login com Twitter/Discord
+- Volte para a faucet oficial
+
+**Opção 3 - Thirdweb Faucet**:
 - Acesse: [thirdweb.com](https://thirdweb.com)
 - Procure pela faucet da Somnia
 - Solicite tokens
+
+**Opção 4 - Ter fundos em outras redes**:
+Se você tem tokens em: Ethereum, Polygon, Arbitrum, Optimism, Base ou BSC
+- O sistema reconhecerá seu endereço como "humano"
+- Tente a faucet oficial novamente
 
 ### 2.3 Fazer uma transação on-chain
 
@@ -125,8 +136,11 @@ https://shannon-explorer.somnia.network/tx/0x...
 ### ❌ Falha ao adicionar rede
 **Solução**: Confira Chain ID 50312 e URL exata do RPC
 
-### ❌ Faucet negando
-**Solução**: Tente novamente mais tarde ou use a faucet da Thirdweb
+### ❌ Faucet negando / "Bot Detected"
+**Solução**: 
+1. Conecte conta social em [quest.somnia.network](https://quest.somnia.network)
+2. Ou use a faucet da Thirdweb
+3. Ou tenha fundos em outras redes (ETH, Polygon, etc.)
 
 ### ❌ TX não aparece no explorer
 **Solução**: Confirme se está no explorer correto (Shannon) e hash completo
